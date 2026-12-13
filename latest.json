@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.7",
-  "changelog": "إضافة إشعار تحديث اختياري والتحقق من سلامة الملف والتوقيع.",
-  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.7.apk",
-  "sha256": "ef8da98d2b7a07c5cc52e299efa5aabe0f0b3b2e7eee9fe0431d72497a8a1dd7"
+  "versionCode": 21,
+  "versionName": "1.0",
+  "changelog": "الإصدار الأول من التطبيق، مع تفعيل برمز يُستخدم مرة واحدة.",
+  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.0.apk",
+  "sha256": "9ef903cf0fbc29eb9425b9c9152717ea81ded53bee46a419508961d9857526b8"
 }
