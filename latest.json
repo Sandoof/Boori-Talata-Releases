@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0",
-  "changelog": "الإصدار الأول من التطبيق، مع تفعيل برمز يُستخدم مرة واحدة.",
-  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.0.apk",
-  "sha256": "9ef903cf0fbc29eb9425b9c9152717ea81ded53bee46a419508961d9857526b8"
+  "versionCode": 22,
+  "versionName": "1.1",
+  "changelog": "تحسينات للواجهة الأفقية واستقرار الأزرار، مع تعزيزات للتفعيل والتحديث.",
+  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.1.apk",
+  "sha256": "1e73cb30ecaa907c982ee497b3b39703b3e8a2b62e1464b9cbd3337e93834f58"
 }
