@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.6",
-  "changelog": "ضبط مدة النغمة القصيرة إلى 90 مللي ثانية، وتحسين الانتقال بين النغمات وتقليل تداخل النغمات المحررة، مع تنظيف ملف التحديث بعد التثبيت.",
-  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.6.apk",
-  "sha256": "68f2becd51c6208e5645254b2894148cb6891371cee5f1f0738529a1038a3a91"
+  "versionCode": 28,
+  "versionName": "1.6.1",
+  "changelog": "ضبط الحد الأدنى لمدة النغمة القصيرة على 120 مللي ثانية، مع تحسين الانتقال بين النغمات.",
+  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.6.1.apk",
+  "sha256": "5fb5cfcf70f5ab2d3549d778fea9a86d2aa4bbe2141ce30ee802b83731390c1d"
 }
