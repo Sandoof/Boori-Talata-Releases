@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.3",
-  "changelog": "تحسين استجابة العزف السريع وتقليل تداخل النغمات عند الضغط المتكرر، وتخفيف تحميل الواجهة.",
-  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.3.apk",
-  "sha256": "462f60e0a9df896dab3c11f8c6be2f03bb2ea4b59377a5a58edc320a868dcab4"
+  "versionCode": 25,
+  "versionName": "1.4",
+  "changelog": "تنظيف ملف التحديث المخزن مؤقتًا بعد نجاح التثبيت لتوفير مساحة الجهاز، مع الحفاظ على الإعدادات والتفعيل.",
+  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.4.apk",
+  "sha256": "a0971042fa5d7eeb486078a1e6680097f99b58582eadef432284c029c4e122ee"
 }
