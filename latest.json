@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.4",
-  "changelog": "تنظيف ملف التحديث المخزن مؤقتًا بعد نجاح التثبيت لتوفير مساحة الجهاز، مع الحفاظ على الإعدادات والتفعيل.",
-  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.4.apk",
-  "sha256": "a0971042fa5d7eeb486078a1e6680097f99b58582eadef432284c029c4e122ee"
+  "versionCode": 27,
+  "versionName": "1.6",
+  "changelog": "ضبط مدة النغمة القصيرة إلى 90 مللي ثانية، وتحسين الانتقال بين النغمات وتقليل تداخل النغمات المحررة، مع تنظيف ملف التحديث بعد التثبيت.",
+  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.6.apk",
+  "sha256": "68f2becd51c6208e5645254b2894148cb6891371cee5f1f0738529a1038a3a91"
 }
