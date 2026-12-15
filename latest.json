@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.1",
-  "changelog": "تحسينات للواجهة الأفقية واستقرار الأزرار، مع تعزيزات للتفعيل والتحديث.",
-  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.1.apk",
-  "sha256": "1e73cb30ecaa907c982ee497b3b39703b3e8a2b62e1464b9cbd3337e93834f58"
+  "versionCode": 23,
+  "versionName": "1.2",
+  "changelog": "تحسين محاذاة الأزرار عند الضغط والتدوير، وإصلاح قائمة القنوات في الوضع الأفقي، وإزالة ظهور الصندوق القديم عند فتح التطبيق.",
+  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.2.apk",
+  "sha256": "eca1ce6ae2c23020dbd2092e7c18a6b598281c10db532fd307f201c9721bf7ae"
 }
