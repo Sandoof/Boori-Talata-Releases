@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.6.5",
-  "changelog": "تحسين صور الصندوق والواجهة، واستعادة معلومات الإصدار في الضبط، وإضافة حقوق الملكية وفحص توقيع التطبيق.",
-  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.6.5.apk",
-  "sha256": "6b412ca65e42ac31ae6a724ba956af193f48d8fa085fc940403bc2561f792720"
+  "versionCode": 33,
+  "versionName": "1.6.6",
+  "changelog": "زيادة نطاق لمس الأزرار حتى 7 بكسلات مع ضبطه تلقائيًا لمنع التداخل على الشاشات الضيقة.",
+  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.6.6.apk",
+  "sha256": "6681634abebbccec5a54965ada76a3f4c18ffa5c4efa34baf641e0ea10136291"
 }
