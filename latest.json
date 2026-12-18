@@ -1,7 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "1.6.7",
-  "changelog": "تغييرات بسيطة على الواجهة.",
-  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.6.7.apk",
-  "sha256": "2363f761074af0978f952eb011bbd276ee178d9982123e3fdadfcba50c197b29"
+  "versionCode": 38,
+  "versionName": "1.6.8",
+  "changelog": "🥁 إضافة 4 إيقاعات أورقن جديدة.\n🎯 تحسين استجابة الأزرار واللمس.\n🔐 تطوير نظام التفعيل والأمان.\n🌐 تحسين العمل دون إنترنت.\n🔄 تحسين نظام التحديث.\n⚡ إصلاح الأخطاء وتحسين الاستقرار.",
+  "apkUrl": "https://raw.githubusercontent.com/Sandoof/Boori-Talata-Releases/main/Boori-Talata-1.6.8.apk",
+  "sha256": "e30d60a962b3edbea30e48fcd4cb514be0b2b18d31c17e4f62f600ebb8f78a5f",
+  "signedPayload": "eyJwdXJwb3NlIjoiYm9vcmktdGFsYXRhLXVwZGF0ZS12MSIsInBhY2thZ2VOYW1lIjoiY29tLmV4YW1wbGUuYWlyaG9ybiIsInZlcnNpb25Db2RlIjozOCwidmVyc2lvbk5hbWUiOiIxLjYuOCIsImNoYW5nZWxvZyI6IvCfpYEg2KXYttin2YHYqSA0INil2YrZgtin2LnYp9iqINij2YjYsdmC2YYg2KzYr9mK2K_YqS5cbvCfjq8g2KrYrdiz2YrZhiDYp9iz2KrYrNin2KjYqSDYp9mE2KPYstix2KfYsSDZiNin2YTZhNmF2LMuXG7wn5SQINiq2LfZiNmK2LEg2YbYuNin2YUg2KfZhNiq2YHYudmK2YQg2YjYp9mE2KPZhdin2YYuXG7wn4yQINiq2K3Ys9mK2YYg2KfZhNi52YXZhCDYr9mI2YYg2KXZhtiq2LHZhtiqLlxu8J-UhCDYqtit2LPZitmGINmG2LjYp9mFINin2YTYqtit2K_ZitirLlxu4pqhINil2LXZhNin2K0g2KfZhNij2K7Yt9in2KEg2YjYqtit2LPZitmGINin2YTYp9iz2KrZgtix2KfYsS4iLCJhcGtVcmwiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vU2FuZG9vZi9Cb29yaS1UYWxhdGEtUmVsZWFzZXMvbWFpbi9Cb29yaS1UYWxhdGEtMS42LjguYXBrIiwic2hhMjU2IjoiZTMwZDYwYTk2MmIzZWRiZWEzMGU0OGZjZDRjYjUxNGJlMGIyYjE4ZDMxYzE3ZTRmNjJmNjAwZWJiOGY3OGE1ZiJ9",
+  "signature": "MEQCIB6uKwue9w9qb0IXwQ8CO2VlUUGG-naKjdZ8Ypq_BZn3AiBTMEqoAwEnnjN4GzWZmpHnxH2DZjMXP7SFWjWLzXltXg"
 }
